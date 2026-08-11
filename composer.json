@@ -1,21 +1,18 @@
 {
-    "name": "wbraganca/yii2-dynamicform",
+    "name": "ry-hmn/yii2-dynamicform",
     "description": "It is widget to yii2 framework to clone form elements in a nested manner, maintaining accessibility.",
     "keywords": [
-        "wbraganca",
         "yii2",
         "extension",
         "widget",
         "yii2-dynamicform",
-        "copy DOM element",
-        "yii2 dynamic form"
+        "dynamic form"
     ],
     "type": "yii2-extension",
     "license": "BSD-3-Clause",
     "support": {
-        "issues": "https://github.com/wbraganca/yii2-dynamicform/issues",
-        "wiki": "https://github.com/wbraganca/yii2-dynamicform/wiki/",
-        "source": "https://github.com/wbraganca/yii2-dynamicform"
+        "issues": "https://github.com/ry-hmn/yii2-dynamicform/issues",
+        "source": "https://github.com/ry-hmn/yii2-dynamicform"
     },
     "authors": [
         {
